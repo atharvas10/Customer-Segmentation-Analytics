@@ -1,5 +1,12 @@
 # Customer Segmentation Analytics using K-Means Clustering
 
+
+## Internship Details
+
+- **Company:** CODTECH IT SOLUTIONS PVT. LTD.
+- **Intern ID:** CIS1084
+- **Project:** Customer Segmentation Analyticss
+
 ## 1. Project Overview
 This project uses Machine Learning to segment customers based on their purchasing behaviour. K-Means clustering is applied to group customers into meaningful segments using Recency, Frequency and Monetary (RFM) analysis.
 
